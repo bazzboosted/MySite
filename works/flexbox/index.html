@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Наведите курсор на сцену, чтобы художник пошёл, а на звезду — чтобы она закружилась. Удерживайте сцену, чтобы увидеть анимацию кисти. На сенсорном экране можно коснуться сцены.">
+  <title>Flexbox ролик — The Сайт</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../index.html" aria-label="The Сайт — главная"><span class="brand-tree" aria-hidden="true"><span></span></span><span>The Сайт</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <a href="../../index.html">Главная</a>
+        <a href="../../games.html">Игры</a>
+        <a href="../../series.html">Сериалы</a>
+        <a href="../../works/dom-test/index.html">Dom test</a>
+        <a href="../../works/flexbox/index.html" aria-current="page">Flexbox ролик</a>
+        <a href="../../works/drawing/index.html">Рисунок</a>
+        <a href="../../works/words/index.html">Слова</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap inner-page work-page">
+    <div class="page-intro">
+      <h1>Flexbox ролик</h1>
+      <p>Наведите курсор на сцену, чтобы художник пошёл, а на звезду — чтобы она закружилась. Удерживайте сцену, чтобы увидеть анимацию кисти. На сенсорном экране можно коснуться сцены.</p>
+    </div>
+    <div class="demo-panel demo-flexbox">
+      <div class="stage" tabindex="0" aria-label="Анимация художника">
+          <p class="walk">Иду за мечтой</p>
+          <div class="star-hit" tabindex="0" aria-label="Вращающаяся звезда">
+            <img class="star" src="var1/zvezda.png" alt="Звезда">
+          </div>
+      
+          <p class="dream">Мечта рядом!</p>
+          <img class="brush" src="var1/brush.png" alt="">
+      
+          <img class="man a" src="var1/man1.png" alt="Художник">
+          <img class="man b" src="var1/man2.png" alt="">
+          <img class="man c" src="var1/man3.png" alt="">
+        </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../../index.html" aria-label="The Сайт — главная"><span class="brand-tree" aria-hidden="true"><span></span></span><span>The Сайт</span></a>
+      <p>Учебный проект по вёрстке и прототипированию сайтов</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Я собрал викторину про старые русские ругательства. Выберите ответы на все вопросы (если верных два, это будет указано). В конце можно нажать на любой вопрос и прочитать объяснение.">
+  <title>Dom test — The Сайт</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../index.html" aria-label="The Сайт — главная"><span class="brand-tree" aria-hidden="true"><span></span></span><span>The Сайт</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <a href="../../index.html">Главная</a>
+        <a href="../../games.html">Игры</a>
+        <a href="../../series.html">Сериалы</a>
+        <a href="../../works/dom-test/index.html" aria-current="page">Dom test</a>
+        <a href="../../works/flexbox/index.html">Flexbox ролик</a>
+        <a href="../../works/drawing/index.html">Рисунок</a>
+        <a href="../../works/words/index.html">Слова</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap inner-page work-page">
+    <div class="page-intro">
+      <h1>Dom test</h1>
+      <p>Я собрал викторину про старые русские ругательства. Выберите ответы на все вопросы (если верных два, это будет указано). В конце можно нажать на любой вопрос и прочитать объяснение.</p>
+    </div>
+    <div class="demo-panel demo-dom-test">
+      <div class="page">
+          <div class="top">
+            <div>
+              <h2>Словарь бранных слов</h2>
+              <p class="lead">Узнайте, что на самом деле значат старые русские ругательства</p>
+            </div>
+            <div class="progress" id="progress"></div>
+          </div>
+      
+          <section class="notice" id="notice" hidden>
+            <h2>Вопросы закончились</h2>
+            <p class="score" id="score"></p>
+            <p class="hint">Нажмите на любой вопрос, чтобы увидеть правильный ответ</p>
+            <button class="restart" id="restart" type="button">Пройти заново</button>
+          </section>
+      
+          <div class="area" id="area"></div>
+        </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../../index.html" aria-label="The Сайт — главная"><span class="brand-tree" aria-hidden="true"><span></span></span><span>The Сайт</span></a>
+      <p>Учебный проект по вёрстке и прототипированию сайтов</p>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

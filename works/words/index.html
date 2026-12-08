@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Введите слова и числа через дефис и нажмите «Разобрать». Нажмите на карточку в верхней области или перетащите её, чтобы перенести в синюю рамку. Нажмите на карточку в синей рамке, чтобы добавить слово в красную.">
+  <title>Слова — The Сайт</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../index.html" aria-label="The Сайт — главная"><span class="brand-tree" aria-hidden="true"><span></span></span><span>The Сайт</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <a href="../../index.html">Главная</a>
+        <a href="../../games.html">Игры</a>
+        <a href="../../series.html">Сериалы</a>
+        <a href="../../works/dom-test/index.html">Dom test</a>
+        <a href="../../works/flexbox/index.html">Flexbox ролик</a>
+        <a href="../../works/drawing/index.html">Рисунок</a>
+        <a href="../../works/words/index.html" aria-current="page">Слова</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap inner-page work-page">
+    <div class="page-intro">
+      <h1>Слова</h1>
+      <p>Введите слова и числа через дефис и нажмите «Разобрать». Нажмите на карточку в верхней области или перетащите её, чтобы перенести в синюю рамку. Нажмите на карточку в синей рамке, чтобы добавить слово в красную.</p>
+    </div>
+    <div class="demo-panel demo-words">
+      <div id="block3" class="box"><span class="hint">Блок 3: здесь появятся слова после нажатия «Разобрать»</span></div>
+      
+        <div class="bottom">
+          <div id="block2wrap" class="box">
+            <div id="block2"></div>
+          </div>
+      
+          <div id="block1" class="box">
+            <div class="row">
+              <input id="input" type="text" aria-label="Слова и числа через дефис" value="лес - бочка - 20 - бык - крик - 3 - Бок">
+              <button id="parseBtn">Разобрать</button>
+            </div>
+            <div id="red"></div>
+          </div>
+        </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../../index.html" aria-label="The Сайт — главная"><span class="brand-tree" aria-hidden="true"><span></span></span><span>The Сайт</span></a>
+      <p>Учебный проект по вёрстке и прототипированию сайтов</p>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

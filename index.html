@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="На этом сайте вы сможете больше узнать обо мне и моих интересах. Здесь мои любимые игры, сериалы и учебные работы.">
+  <title>The Сайт</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="The Сайт — главная"><span class="brand-tree" aria-hidden="true"><span></span></span><span>The Сайт</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <a href="index.html" aria-current="page">Главная</a>
+        <a href="games.html">Игры</a>
+        <a href="series.html">Сериалы</a>
+        <a href="works/dom-test/index.html">Dom test</a>
+        <a href="works/flexbox/index.html">Flexbox ролик</a>
+        <a href="works/drawing/index.html">Рисунок</a>
+        <a href="works/words/index.html">Слова</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <h1>The Сайт</h1>
+        <p>Мои любимые игры и сериалы, впечатления о них и четыре работы по веб-вёрстке.</p>
+        <a class="hero-action" href="#collections">Смотреть подборки <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <div class="wrap home-content">
+      <section id="collections" aria-labelledby="collections-title">
+        <h2 id="collections-title">Мои подборки</h2>
+        <div class="collection-grid">
+          <a class="collection-card collection-games" href="games.html">
+            <img src="assets/images/beat-saber.jpeg" alt="" width="740" height="300">
+            <span>5 любимых игр</span><span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="collection-card collection-series" href="series.html">
+            <img src="assets/images/supernatural.jpeg" alt="" width="308" height="462">
+            <span>5 любимых сериалов</span><span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+      <section class="home-work" aria-labelledby="work-title">
+        <h2 id="work-title">Учебные работы</h2>
+        <ul class="work-grid">
+          <li><a href="works/dom-test/index.html"><strong>Dom test</strong><span>Викторина на JavaScript</span><span class="work-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="works/flexbox/index.html"><strong>Flexbox ролик</strong><span>Анимация художника</span><span class="work-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="works/drawing/index.html"><strong>Рисунок</strong><span>Натюрморт на CSS</span><span class="work-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="works/words/index.html"><strong>Слова</strong><span>Сортировка слов и чисел</span><span class="work-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html" aria-label="The Сайт — главная"><span class="brand-tree" aria-hidden="true"><span></span></span><span>The Сайт</span></a>
+      <p>Учебный проект по вёрстке и прототипированию сайтов</p>
+    </div>
+  </footer>
+</body>
+</html>

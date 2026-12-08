@@ -1,0 +1,108 @@
+.stage {
+  box-sizing: border-box;
+  width: 200px;
+  height: 200px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background: linear-gradient(#445e64, #30454c);
+  border: 1px solid #62777b;
+  border-radius: 6px;
+}
+
+.walk, .dream {
+  margin: 0;
+  opacity: 0;
+}
+
+.stage:is(:hover, :focus-within) .walk { opacity: 1; }
+.stage:active .walk { opacity: 0; }
+
+.dream {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 8px;
+  text-align: center;
+}
+.stage:active .dream { opacity: 1; }
+
+.star-hit {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.star {
+  width: 34px;
+  height: 34px;
+  opacity: 0;
+}
+.stage:is(:hover, :focus-within) .star { opacity: 1; }
+.star-hit:is(:hover, :focus-visible) .star { animation: spin 1.6s linear infinite; }
+.stage:active .star { opacity: 0; animation: none; }
+
+@keyframes spin {
+  50% { transform: translate(-40px, 50px) rotate(180deg); }
+  100% { transform: translate(0, 0) rotate(360deg); }
+}
+
+.brush {
+  position: absolute;
+  left: 0;
+  top: 26px;
+  width: 28px;
+  height: 28px;
+  opacity: 0;
+  offset-path: path("M2 22 C 48 80, 66 8, 82 30 S 114 30, 134 30 S 166 6, 178 14");
+  offset-rotate: reverse 210deg;
+  offset-anchor: 18% 22%;
+  offset-distance: 100%;
+}
+.stage:active .brush {
+  opacity: 1;
+  animation: along 1.4s linear infinite;
+}
+@keyframes along {
+  0% { offset-distance: 100%; }
+  100% { offset-distance: 0%; }
+}
+
+.man {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  height: 150px;
+  margin-left: -50px;
+  opacity: 0;
+}
+.a { opacity: 1; }
+
+.stage:is(:hover, :focus-within) .a { animation: leg1 0.8s linear infinite; }
+.stage:is(:hover, :focus-within) .b { animation: leg2 0.8s linear infinite; }
+.stage:is(:hover, :focus-within) .c { animation: leg3 0.8s linear infinite; }
+
+@keyframes leg1 {
+  0%, 24% { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+@keyframes leg2 {
+  0%, 24% { opacity: 0; }
+  25%, 49% { opacity: 1; }
+  50%, 74% { opacity: 0; }
+  75%, 100% { opacity: 1; }
+}
+@keyframes leg3 {
+  0%, 49% { opacity: 0; }
+  50%, 74% { opacity: 1; }
+  75%, 100% { opacity: 0; }
+}
+
+.stage:active { animation: breathe 0.8s ease-in-out infinite; }
+@keyframes breathe {
+  50% { transform: scale(1.06); }
+  80% { transform: scale(0.96); }
+}

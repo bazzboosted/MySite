@@ -1,0 +1,260 @@
+.content {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    background: #b7c99b;
+
+}
+.pic{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    left: -3px;
+}
+
+.picture-frame {
+    position: absolute;
+    left: 47px;
+    top: 17px;
+    width: 110px;
+    height: 118px;
+    z-index: 5;
+}
+.scallops {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    --scallop-distance: 0px;
+    left: -1px;
+    z-index: 1;
+}
+.scallops span {
+    position: relative;
+    width: 15px;
+    height: 15px;
+    border: 3px solid white;
+    border-radius: 50%;
+    background: #b7c99b;
+}
+.scallops-top {
+    position: absolute;
+    left: 5px;
+    width: 100px;
+    height: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+.scallops-left,
+.scallops-right {
+    position: absolute;
+    top: 8px;
+    width: 20px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.scallops-left { left: -1px; }
+.scallops-right { right: -1px; }
+
+.frame-box {
+    position: absolute;
+    left: 6px;
+    top: 6px;
+    width: 98px;
+    height: 106px;
+    background: white;
+    z-index: 2;
+}
+.picture {
+    position: absolute;
+    left: 4px;
+    top: 4px;
+    width: 90px;
+    height: 96px;
+    overflow: hidden;
+    background:
+    radial-gradient(
+        circle at 65% 35%,
+         white 0 7px,
+         #7c9fff 45px,
+         #3eaef4 75px,
+         #4423ff 100%
+        );
+}
+.sun {
+    position: absolute;
+    right: -9px;
+    top: -10px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border-width: 1px;
+    border-style: solid;
+    background: #fff461;
+    border-color: rgb(215, 209, 34)
+}
+.teapot {
+    position: absolute;
+    left: 5px;
+    top: 36px;
+    width: 68px;
+    height: 50px;
+}
+.teapot-handle {
+    position: absolute;
+    right: -5px;
+    top: 13px;
+    width: 20px;
+    height: 19px;
+    border: 2px solid #d92141;
+    border-radius: 50%;
+    z-index: 1;
+}
+.teapot-spout {
+    position: absolute;
+    left: -4px;
+    top: 14px;
+    width: 42px;
+    height: 20px;
+    background: #d92141;
+    clip-path: polygon(
+        100% 55%,
+        20% 0%,
+        0% 5%,
+        85% 100%
+    );
+    z-index: 1;
+}
+
+.teapot-body {
+    position: absolute;
+    left: 13px;
+    top: 9px;
+    width: 52px;
+    height: 41px;
+    border-radius: 50% 50% 45% 45%;
+    background:
+        radial-gradient(
+            circle at 35% 25%,
+            white 0 7px,
+            #ffb6c1 17px,
+            #ec506b 30px,
+            #d81d3f 100%
+        );
+
+    z-index: 3;
+}
+.teapot-lid {
+    position: absolute;
+    left: 22px;
+    top: -3px;
+    width: 31px;
+    height: 21px;
+    border-radius: 50%;
+       background:
+        radial-gradient(
+            circle at 35% 25%,
+            white 0 1px,
+            #ffb6c1 5px,
+            #ec506b 12px,
+            #d81d3f 90%
+        );
+
+    z-index: 2;
+}
+
+.teapot-lid::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: -6px;
+    width: 8px;
+    height: 7px;
+    border-radius: 50%;
+    background: #da2141;
+
+}
+.picture-ground {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 12px;
+    background: #d2782b;
+    z-index: 5;
+}
+.chair {
+    position: absolute;
+    width: 60px;
+    height: 130px;
+    bottom: 1px;
+    z-index: 8;
+}
+.chair-left { left: 8px; }
+.chair-right { 
+    right: 0px; 
+    transform: scaleX(-1);
+}
+
+.chair-leg-front {
+    position: absolute;
+    top: 73px;
+    left: 50px;
+    width: 10px;
+    height: 50px;
+    background: #b96a28;
+}
+
+.chair-back-leg {
+    position: absolute;
+    width: 55px;
+    height: 120px;
+    background: transparent;
+    border-right: 10px solid #b96a28; 
+    border-radius: 50%; 
+    
+    top: 3px;
+    left: -35px; 
+}
+
+.chair-seat {
+    position: absolute;
+    top: 70px;
+    left: 18px; 
+    width: 45px;
+    height: 14px;
+    background: #a95620;
+    border-radius: 2px;
+    z-index: 9;
+}
+.table {
+    position: absolute;
+    left: 90px;
+    top: 170px;
+    z-index: 10;
+}
+.table-leg {
+    position: absolute;
+    top: -50px;
+    left: 1px;
+    width: 24px;
+    height: 54px;
+    border-radius: 100%;
+    background: #d2782b;
+}
+.table-base {
+    position: absolute;
+    left: -10px;
+    width: 47px;
+    height: 39px;
+    background: #d2782b;
+    clip-path: polygon(
+        45% 0,
+        55% 0,
+        100% 100%,
+        0 100%
+    );
+}
