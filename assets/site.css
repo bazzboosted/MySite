@@ -2,7 +2,7 @@
   color-scheme: dark;
   --night: #141311;
   --panel: #201e1b;
-  --chrome: rgb(25 23 20 / 94%);
+  --chrome: #191714;
   --line: #4a3b2e;
   --rim: rgb(239 187 119 / 26%);
   --ink: #f7f1e7;
@@ -37,14 +37,16 @@ body::before {
     url("images/snowy-courtyard.webp") 70% center / cover no-repeat;
 }
 
+html { scroll-padding-top: 85px; }
+
 main { flex: 1; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid #e6a759; outline-offset: 4px; }
 .wrap { width: min(100% - var(--gutter) * 2, 1240px); margin-inline: auto; }
 
 .skip-link {
-  position: absolute;
-  z-index: 3;
+  position: fixed;
+  z-index: 11;
   top: 8px;
   left: 8px;
   padding: 8px 14px;
@@ -56,7 +58,13 @@ a { color: inherit; }
 
 .skip-link:focus { transform: none; }
 
-.site-header { border-bottom: 1px solid var(--line); background: var(--chrome); }
+.site-header {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--chrome);
+}
 
 .header-inner, .footer-inner {
   display: flex;
@@ -161,7 +169,7 @@ a { color: inherit; }
 .hero h1 { font-size: clamp(64px, 10vw, 148px); letter-spacing: -.075em; }
 .hero p {
   max-width: 37ch;
-  margin: 24px 0 29px;
+  margin: 100px 0 29px;
   color: var(--muted);
   font-size: clamp(17px, 2vw, 22px);
 }
@@ -264,10 +272,10 @@ a { color: inherit; }
 .work-arrow { position: absolute; top: 15px; right: 15px; }
 
 .page-intro { max-width: 740px; margin-bottom: clamp(26px, 4vw, 48px); }
-.page-intro h1 { font-size: clamp(42px, 7vw, 88px); letter-spacing: -.045em; }
+.page-intro h1 { font-size: clamp(42px, 7vw, 88px); letter-spacing: -.45em; }
 .page-intro p {
   max-width: 66ch;
-  margin: 18px 0 0;
+  margin: 180px 100px 100px;
   color: var(--muted);
   font-size: clamp(16px, 2vw, 19px);
 }
@@ -329,6 +337,7 @@ a { color: inherit; }
 .site-footer p { margin: 0; color: var(--muted); font-size: 13px; }
 
 @media (max-width: 920px) {
+  html { scroll-padding-top: 132px; }
   .header-inner { flex-wrap: wrap; gap: 10px; padding-block: 12px; }
   .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -349,6 +358,7 @@ a { color: inherit; }
 }
 
 @media (max-width: 410px) {
+  html { scroll-padding-top: 163px; }
   .collection-grid { grid-template-columns: 1fr; }
 }
 
